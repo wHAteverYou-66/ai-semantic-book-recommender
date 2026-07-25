@@ -88,6 +88,6 @@ I have also included the original Jupyter Notebooks and raw data files used duri
 
 
 <div align="center">
-<p>👾 <strong>Built by Nitika Padmakar | © 2026</strong> 👾</p>
+<p>👾 <strong>Built by Nitika Padmakar & Rohini Bhalavi | © 2026</strong> 👾</p>
 <p><em>Always keep exploring the universe of knowledge!</em> 🌠</p>
 </div>
